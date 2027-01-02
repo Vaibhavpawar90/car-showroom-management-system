@@ -129,10 +129,59 @@ Core database development, data cleaning, validation, and SQL business analysis 
 
 Further improvements and portfolio documentation are in progress.
 
+
+## ▶️ How to Run This Project
+
+### Requirements
+- PostgreSQL
+- pgAdmin 4
+
+### Step 1: Create a Database
+Create a new, empty PostgreSQL database named `car_showroom`.
+
+### Step 2: Create Database Tables
+Open pgAdmin 4, connect to the new database, and execute:
+
+`SQL/01_create_tables.sql`
+
+### Step 3: Insert Project Data
+Execute the following scripts in order:
+
+1. `SQL/02_insert_cars.sql`
+2. `SQL/03_insert_customers_employees.sql`
+3. `SQL/04_insert_sales.sql`
+4. `SQL/05_insert_payments.sql`
+5. `SQL/06_insert_services.sql`
+
+### Step 4: Perform SQL Analysis
+Explore the `SQL/Analysis/` folder and execute the queries to analyze:
+- Car inventory
+- Sales and revenue
+- Employee performance
+- Customer spending
+- Business KPIs
+- Monthly service revenue
+
+### Step 5: Data Cleaning and Validation
+Explore the `SQL/Data_Cleaning/` folder to review:
+- Customer duplicate detection and cleanup
+- Car inventory duplicate detection and cleanup
+- Final database validation
+
+**Note:** The data-cleaning folder documents cleanup already performed. Review the scripts before execution. Do not rerun historical DELETE statements on the final dataset.
+
+### Expected Project Results
+After successfully executing the setup scripts, the database contains:
+
+- 6 database tables
+- 67 total records
+- 23 SQL analysis queries
+
+**Important:** Run the setup scripts only in a fresh, empty database. Do not execute them again in an already populated database, as this may create duplicate records or table errors.
+
 ## 👨‍💻 Author
 **Vaibhav Maroti Pawar**
 
 Aspiring Data Analyst
 
 Skills: SQL | Excel | Python | Power BI
-
